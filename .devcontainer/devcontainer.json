@@ -2,7 +2,7 @@
 	"name": "SBOM Supply-Chain Development",
 	"image": "mcr.microsoft.com/devcontainers/base:bookworm",
 	"features": {
-		"ghcr.io/devcontainers/features/docker-in-docker:4.1.3": {
+		"ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {
 			"version": "latest",
 			"moby": true,
 			"azureDnsAutoDetection": true,
